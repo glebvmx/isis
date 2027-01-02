@@ -7,7 +7,7 @@
 
 A malformed reachability field must not change a link-state database. The first step is a bounded walk over one packet.
 
-**Planning stage.** This repository describes a proposed library for [Qedran](https://github.com/glebvmx/rattler). It has no executable, checked protocol proofs or release.
+**Planning stage.** This repository describes a proposed library for [Qedran](https://github.com/glebvmx/qedran). It has no executable, checked protocol proofs or release.
 
 [Design](DESIGN.md) · [Roadmap](ROADMAP.md) · [Proof goals](PROOFS.md) · [RFC scope](docs/RFC.md) · [Next task](HANDOFF.md)
 
@@ -21,4 +21,4 @@ Use a TLV body 08 02 00 00 for two padding octets. Reject the same field with it
 
 AnTT checks individual properties against explicit models and assumptions. The language's positioning makes no claim of full compiler correctness or verification of this design.
 
-[Apache-2.0](LICENSE) · [Brand guide](https://github.com/glebvmx/rattler/blob/main/BRAND.md)
+[Apache-2.0](LICENSE) · [Brand guide](https://github.com/glebvmx/qedran/blob/main/BRAND.md)
